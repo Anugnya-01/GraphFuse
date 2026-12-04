@@ -84,8 +84,6 @@ def artifacts_ready() -> tuple[bool, bool]:
 st.sidebar.title("📜 GraphFuse")
 st.sidebar.caption("Amendment-aware hybrid retrieval + knowledge graph for Indian environmental regulations")
 clauses_ready, graph_ready = artifacts_ready()
-st.write("DEBUG - Streamlit secret available:", bool(st.secrets.get("GROQ_API_KEY", "")))
-st.write("DEBUG - Settings key available:", bool(settings.groq_api_key))
 st.sidebar.divider()
 mode = st.sidebar.selectbox("Retrieval configuration", list(MODE_PRESETS),
                             index=list(MODE_PRESETS).index(DEFAULT_MODE), format_func=MODE_LABELS.get)
