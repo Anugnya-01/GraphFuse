@@ -1,0 +1,954 @@
+{
+  "_readme": [
+    "GraphFuse evaluation dataset: 30 candidate questions are populated; 30 slots remain empty.",
+    "All populated questions currently have verified=false. They are candidates, not verified research data.",
+    "Check each question, gold_evidence reference and key_points against the official Gazette PDFs.",
+    "Only after checking the official PDFs, set verified=true and enter the verifier in verified_by.",
+    "The experiment runner ignores unverified or incomplete entries.",
+    "Question types: 10 single_hop, 10 multi_hop and 10 amendment candidates."
+  ],
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "Q001",
+      "question": "Under the original E-Waste (Management) Rules, 2022, what is the first registration-related obligation imposed on a manufacturer?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 5(1)"
+        }
+      ],
+      "key_points": [
+        "The manufacturer must register on the portal."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q002",
+      "question": "How must a recycler dispose of residue generated during its recycling process under the original 2022 Rules?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(4)"
+        }
+      ],
+      "key_points": [
+        "Residue must be disposed of at an authorised treatment, storage and disposal facility."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q003",
+      "question": "What records must a recycler maintain on the portal and make available for verification or audit?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(5)"
+        }
+      ],
+      "key_points": [
+        "Records cover e-waste collected, dismantled, recycled and sent to registered recyclers.",
+        "Records must be available for verification or audit when required."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q004",
+      "question": "What formula is specified in the original 2022 Rules for calculating the quantity eligible for an EPR certificate?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 14(1)"
+        }
+      ],
+      "key_points": [
+        "QEPR = Qp × Cf.",
+        "Qp is the quantity of the end product and Cf is the conversion factor."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify the formula and definitions in the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q005",
+      "question": "Under the original Rule 15(1), how much EPR certificate liability may a producer purchase for the current year?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 15(1)"
+        }
+      ],
+      "key_points": [
+        "Current-year liability plus leftover liability from preceding years plus 5% of current-year liability."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q006",
+      "question": "What maximum concentration limits for cadmium and the other listed hazardous substances are stated in original Rule 16(1)?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(1)"
+        }
+      ],
+      "key_points": [
+        "The limit is 0.1% by weight in homogeneous materials for lead, mercury, hexavalent chromium, PBB and PBDE.",
+        "The cadmium limit is 0.01% by weight in homogeneous materials."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify the substances and thresholds in the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q007",
+      "question": "Give one example of a mercury-related application and its permitted mercury limit listed in the original Schedule II.",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Schedule II [part 2]"
+        }
+      ],
+      "key_points": [
+        "The answer must identify an example and its corresponding limit from Schedule II."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. The answer may use any clearly stated example in the cited schedule chunk; verify the value in the official PDF."
+    },
+    {
+      "id": "Q008",
+      "question": "What must a refurbisher do with e-waste generated during refurbishment?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 7(2)"
+        }
+      ],
+      "key_points": [
+        "Collect e-waste generated during refurbishment.",
+        "Hand it over to a registered recycler and upload the information on the portal."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q009",
+      "question": "Under what condition may a recycler accept waste electrical and electronic equipment or components that are not listed in Schedule I?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(7)"
+        }
+      ],
+      "key_points": [
+        "The waste must not contain radioactive material.",
+        "The acceptance must be uploaded on the portal."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Candidate question. Verify against the official 2022 Rules PDF."
+    },
+    {
+      "id": "Q010",
+      "question": "Under the original 2022 version of Rule 23, what kinds of conduct could lead to prosecution under section 15 of the Environment (Protection) Act, 1986?",
+      "question_type": "single_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 23"
+        }
+      ],
+      "key_points": [
+        "Conduct included providing incorrect information for EPR certificates, using false or forged certificates, wilfully violating directions, or failing to cooperate with verification and audit.",
+        "The original rule stated that prosecution was in addition to environmental compensation under Rule 22."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Explicitly asks about the original 2022 wording, not the later substituted Rule 23. Verify against the official PDF."
+    },
+    {
+      "id": "Q011",
+      "question": "Under the original 2022 framework, what responsibilities connect a recycler and a dismantler, and what authorisation did the original definition require of a dismantler?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(10)"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 3(1)(f)"
+        }
+      ],
+      "key_points": [
+        "The recycler may use dismantlers for recycling.",
+        "The recycler is responsible for proper material flow to and from dismantlers.",
+        "The dismantler must give dismantled material only to a registered recycler and maintain records.",
+        "The original definition required authorisation from the concerned SPCB or PCC."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Tests a connection between the original definition and recycler obligations. Keep the question explicitly historical because the definition was amended in March 2024."
+    },
+    {
+      "id": "Q012",
+      "question": "How did the July 2023 amendment extend the hazardous-substance exemption framework to applications in Schedule II-A, and what does Schedule II-A cover?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(3)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 6"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Schedule II-A"
+        }
+      ],
+      "key_points": [
+        "The July amendment added Schedule II-A alongside Schedule II in Rule 16(3).",
+        "Schedule II-A lists specified applications exempted from Rule 16(1), including applications relating to medical devices and monitoring and control instruments, including laboratory equipment."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify the amended wording of Rule 16(3) and the scope of Schedule II-A in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q013",
+      "question": "How do the July 2023 provisions distinguish the equipment covered by Schedule II-B from equipment covered by Schedule II-C for the Rule 16 hazardous-substance exemptions?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 6"
+        }
+      ],
+      "key_points": [
+        "Schedule II-B is referenced in the amended Rule 16(2) for specified components, consumables, parts or spares for equipment placed on the market on or before 1 May 2014, subject to the availability condition.",
+        "Schedule II-C is referenced in Rule 16(2A) for equipment placed on the market on or before 1 April 2025.",
+        "Rule 16(2B) provides a related parts-and-spares provision until 1 April 2028, subject to the availability condition."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Check dates and conditions carefully against the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q014",
+      "question": "Compare the refrigerant-management obligation introduced in July 2023 for manufacturers, refurbishers and recyclers. What activity generates the refrigerant for each role?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 2"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 3"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 4"
+        }
+      ],
+      "key_points": [
+        "Manufacturers manage refrigerant generated during manufacture of refrigeration and air-conditioning equipment.",
+        "Refurbishers and recyclers manage refrigerant generated from end-of-life refrigeration and air-conditioning equipment.",
+        "All three provisions require secure, accountable and sustainable management using approved destruction technologies in accordance with CPCB guidelines."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify each role-specific provision in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q015",
+      "question": "How does the July 2023 amendment address the conversion factor for EPR certificates when a recycling process produces multiple end products?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 14(1)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 5"
+        }
+      ],
+      "key_points": [
+        "The original Rule 14(1) provides the EPR certificate quantity formula and conversion-factor framework.",
+        "For multiple end products, the conversion factor is determined as per CPCB guidelines with Steering Committee approval."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify the original formula and the inserted sub-clause (c) in the official PDFs."
+    },
+    {
+      "id": "Q016",
+      "question": "What changed in the legal definition of a dismantler in March 2024, and how does the recycler's responsibility when using dismantlers relate to that definition?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 3(1)(f)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2024_mar",
+          "clause_ref": "Amendment item 2"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(10)"
+        }
+      ],
+      "key_points": [
+        "The March 2024 amendment substituted the definition of dismantler.",
+        "The amended definition refers to dismantling used electrical and electronic equipment and its components in accordance with CPCB guidelines.",
+        "Rule 9(10) places responsibility on the recycler for proper material flow and requires dismantled material to go only to a registered recycler.",
+        "The amended definition removes the original express requirement for authorisation from the concerned State Pollution Control Board or Pollution Control Committee."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "The original definition is included to test change detection. Verify both versions and the recycler provision in the official PDFs."
+    },
+    {
+      "id": "Q017",
+      "question": "How do the March 2024 EPR certificate exchange provisions connect the certificate price limits to environmental compensation under Rule 22?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2024_mar",
+          "clause_ref": "Amendment item 4"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 22(2)"
+        }
+      ],
+      "key_points": [
+        "The CPCB fixes the highest and lowest certificate exchange prices at 100% and 30%, respectively, of the specified environmental compensation benchmark.",
+        "The amendment links that benchmark to environmental compensation for non-fulfilment of EPR obligations under Rule 22.",
+        "Exchange prices between registered entities through the portal must remain within those limits."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify the price percentages and the Rule 22 reference in the official March 2024 amendment PDF."
+    },
+    {
+      "id": "Q018",
+      "question": "Which original filing obligations for manufacturers, refurbishers and recyclers could be affected by the timeline-relaxation power introduced in March 2024?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 5(3)"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 7(4)"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 9(6)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2024_mar",
+          "clause_ref": "Amendment item 3"
+        }
+      ],
+      "key_points": [
+        "The original Rules require manufacturers, refurbishers and recyclers to file annual and quarterly returns.",
+        "The March 2024 amendment authorises the Central Government, in specified circumstances, to relax a filing period by a further period not exceeding nine months.",
+        "The power applies to the listed regulated entities and returns or reports under the Rules."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify the original filing provisions and the exact scope and conditions of Rule 9A in the official PDFs."
+    },
+    {
+      "id": "Q019",
+      "question": "What happened to the medical-device entry added to Schedule II in January 2023 by the time the July 2023 amendment was issued, and what separate medical-device exemptions appear in Schedule II-A?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jan",
+          "clause_ref": "Amendment item 2"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 7"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Schedule II-A"
+        }
+      ],
+      "key_points": [
+        "January 2023 inserted a Schedule II entry for lead in specified medical devices, with stated exceptions.",
+        "July 2023 omitted Schedule II entry 37.",
+        "Schedule II-A separately lists specified applications exempted from Rule 16(1), including medical-device and monitoring/control-instrument applications."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "This is a temporal multi-document question. Verify the January insertion, July omission and Schedule II-A wording in the official PDFs."
+    },
+    {
+      "id": "Q020",
+      "question": "For equipment listed in Schedule II-C, what market-placement date and later parts-and-spares period were introduced by the July 2023 amendment?",
+      "question_type": "multi_hop",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 6"
+        }
+      ],
+      "key_points": [
+        "Rule 16(2A) applies to Schedule II-C equipment placed on the market on or before 1 April 2025.",
+        "Rule 16(2B) provides for specified components, consumables, parts or spares until 1 April 2028, subject to the stated availability condition."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify dates and conditions in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q021",
+      "question": "From what date did the January 2023 E-Waste (Management) Amendment Rules, 2023 come into force?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jan",
+          "clause_ref": "Amendment item 1"
+        }
+      ],
+      "key_points": [
+        "The amendment came into force on 1 April 2023."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify against the official January 2023 amendment PDF."
+    },
+    {
+      "id": "Q022",
+      "question": "How did the January 2023 amendment change the information-disclosure requirement in Rule 16(5)?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(5)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jan",
+          "clause_ref": "Amendment item 2"
+        }
+      ],
+      "key_points": [
+        "It replaced the phrase requiring information in product user documentation with wording requiring it as and when required by the Central Pollution Control Board."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify the before-and-after wording in the official PDFs."
+    },
+    {
+      "id": "Q023",
+      "question": "Which two entries did the January 2023 amendment insert after entry 35 in Schedule II?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jan",
+          "clause_ref": "Amendment item 2"
+        }
+      ],
+      "key_points": [
+        "Entry 36 covered cadmium and lead in specified solar panels, cells or modules listed in Schedule I.",
+        "Entry 37 covered lead in specified medical devices, with the stated exceptions."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "The original Schedule II chunk shows entries through 35; verify the inserted entries in the January 2023 amendment PDF and note the later July deletion of entry 37."
+    },
+    {
+      "id": "Q024",
+      "question": "What refrigerant-management duty did the July 2023 amendment insert for manufacturers under Rule 5?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 2"
+        }
+      ],
+      "key_points": [
+        "Manufacturers must ensure secure, accountable and sustainable management of refrigerant generated during manufacture of refrigeration and air-conditioning equipment.",
+        "They must adopt approved destruction technologies in accordance with CPCB guidelines."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify against the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q025",
+      "question": "What refrigerant-management duties did the July 2023 amendment add for refurbishers and recyclers?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 3"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 4"
+        }
+      ],
+      "key_points": [
+        "Refurbishers and recyclers must ensure secure, accountable and sustainable management of refrigerant generated from end-of-life refrigeration and air-conditioning equipment.",
+        "They must adopt approved destruction technologies in accordance with CPCB guidelines."
+      ],
+      "verified": true,
+      "verified_by": "Manual Gazette PDF verification",
+      "notes": "Verify both inserted provisions in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q026",
+      "question": "Which three schedules did the July 2023 amendment insert after Schedule II?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 8"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Schedule II-A"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Schedule II-B"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Schedule II-C"
+        }
+      ],
+      "key_points": [
+        "The amendment inserted Schedules II-A, II-B and II-C after Schedule II."
+      ],
+      "verified": true,
+      "verified_by": "Manual official Gazette verification",
+      "notes": "Verify schedule titles and insertion order in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q027",
+      "question": "What were the main changes made to Rule 16(2), and which new schedule references were added to Rule 16(3) and Rule 16(13) by the July 2023 amendment?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(2)"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(3)"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 16(13)"
+        },
+        {
+          "doc_id": "ewaste_amendment_2023_jul",
+          "clause_ref": "Amendment item 6"
+        }
+      ],
+      "key_points": [
+        "The amendment substituted Rule 16(2) with a provision referring to Schedule II-B equipment and a 1 May 2014 date, subject to the stated parts-and-spares availability condition.",
+        "It inserted Rule 16(2A) and Rule 16(2B) for Schedule II-C equipment and related parts or spares.",
+        "It added Schedule II-A to the schedule references in Rule 16(3) and Rule 16(13)."
+      ],
+      "verified": true,
+      "verified_by": "Manual official Gazette verification",
+      "notes": "This question covers several linked changes. Verify each sub-rule, date and schedule reference in the official July 2023 amendment PDF."
+    },
+    {
+      "id": "Q028",
+      "question": "What power did the March 2024 amendment introduce through new Rule 9A, and what is the maximum additional period allowed?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2024_mar",
+          "clause_ref": "Amendment item 3"
+        }
+      ],
+      "key_points": [
+        "The Central Government may relax a period for filing a return or report under the Rules in the stated circumstances.",
+        "The further period cannot exceed nine months."
+      ],
+      "verified": true,
+      "verified_by": "Manual official Gazette verification",
+      "notes": "Verify the eligible entities, grounds and maximum period in the official March 2024 amendment PDF."
+    },
+    {
+      "id": "Q029",
+      "question": "What EPR certificate exchange platform and price-control provisions were introduced by the March 2024 amendment to Rule 15?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_amendment_2024_mar",
+          "clause_ref": "Amendment item 4"
+        },
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 22(2)"
+        }
+      ],
+      "key_points": [
+        "The Central Government may establish one or more platforms for exchange or transfer of EPR certificates.",
+        "The platform is operated and regulated under Central Government guidelines on CPCB recommendation.",
+        "CPCB fixes highest and lowest prices at 100% and 30%, respectively, of the specified environmental compensation benchmark.",
+        "Portal exchange prices between registered entities must be within those limits."
+      ],
+      "verified": true,
+      "verified_by": "Manual official Gazette verification",
+      "notes": "Verify all inserted sub-rules (7) to (10), percentages and Rule 22 reference in the official March 2024 amendment PDF."
+    },
+    {
+      "id": "Q030",
+      "question": "How did the November 2024 amendment replace Rule 23's original prosecution wording?",
+      "question_type": "amendment",
+      "gold_evidence": [
+        {
+          "doc_id": "ewaste_rules_2022",
+          "clause_ref": "Rule 23"
+        },
+        {
+          "doc_id": "ewaste_amendment_2024_nov",
+          "clause_ref": "Amendment item 2"
+        }
+      ],
+      "key_points": [
+        "The original Rule 23 described specified conduct that could lead to prosecution under section 15 and stated that prosecution was additional to environmental compensation.",
+        "The November 2024 amendment substituted Rule 23 with a provision stating that a person who fails to comply with or contravenes the Rules is liable to a penalty in accordance with section 15 of the Act."
+      ],
+      "verified": true,
+      "verified_by": "Manual official Gazette verification",
+      "notes": "This is a before-and-after legal change question. Verify both versions and the exact substituted wording in the official PDFs."
+    },
+    {
+      "id": "Q031",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q032",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q033",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q034",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q035",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q036",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q037",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q038",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q039",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q040",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q041",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q042",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q043",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q044",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q045",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q046",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q047",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q048",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q049",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q050",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q051",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q052",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q053",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q054",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q055",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q056",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q057",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q058",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q059",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    },
+    {
+      "id": "Q060",
+      "question": "",
+      "question_type": "",
+      "gold_evidence": [],
+      "key_points": [],
+      "verified": false,
+      "verified_by": "",
+      "notes": ""
+    }
+  ]
+}

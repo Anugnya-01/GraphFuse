@@ -1,0 +1,22 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Generated artifacts (rebuild with the scripts)
+artifacts/vector_db/*
+artifacts/graphs/*
+!artifacts/vector_db/.gitkeep
+!artifacts/graphs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/evaluation/results/
+
+# Regulation PDFs: add them yourself (check licensing before committing)
+data/raw/*.pdf
+
+data/evaluation/diagnostics/
+data/evaluation/*.backup*

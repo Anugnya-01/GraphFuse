@@ -1,0 +1,25 @@
+
+{
+  "_note": "Manifest for the E-Waste (Management) Rules, 2022 and all four identified amendments. PDF file names must match the files in data/raw.",
+  "_sources": "Principal rules: G.S.R. 801(E), 2 Nov 2022. Amendments: G.S.R. 61(E), 30 Jan 2023; G.S.R. 534(E), 24 Jul 2023; G.S.R. 164(E), 8 Mar 2024; G.S.R. 699(E), 12 Nov 2024.",
+  "ewaste_rules_2022.pdf": {
+    "is_amendment": false
+  },
+  "ewaste_amendment_2023_jan.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  },
+  "ewaste_amendment_2023_jul.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  },
+  "ewaste_amendment_2024_mar.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  },
+  "ewaste_amendment_2024_nov.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  }
+}
+

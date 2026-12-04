@@ -1,0 +1,19 @@
+{
+  "_note": "EXAMPLE ONLY. Copy this file to documents_manifest.json (same folder) and edit. Keys are the PDF file names you saved in data/raw. Names, dates and years are detected automatically from the PDF; you only NEED is_amendment and amends_document_ids. A doc_id is the file name in lower case without .pdf, with other characters turned into underscores.",
+  "_sources": "Principal rules: G.S.R. 801(E), 2 Nov 2022. Amendments: G.S.R. 61(E), 30 Jan 2023; G.S.R. 534(E), 24 Jul 2023; G.S.R. 164(E), 8 Mar 2024. A further 2024 amendment was reported for Nov 2024: confirm it on egazette.gov.in and add it the same way if it exists.",
+  "ewaste_rules_2022.pdf": {
+    "is_amendment": false
+  },
+  "ewaste_amendment_2023_jan.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  },
+  "ewaste_amendment_2023_jul.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  },
+  "ewaste_amendment_2024_mar.pdf": {
+    "is_amendment": true,
+    "amends_document_ids": ["ewaste_rules_2022"]
+  }
+}

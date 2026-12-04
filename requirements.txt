@@ -1,0 +1,17 @@
+# GraphFuse dependencies (Python 3.11 recommended).
+# Versions are lower bounds; the versions the code was tested with are listed in README.md.
+pymupdf>=1.24.3
+spacy>=3.7
+sentence-transformers>=3.0
+chromadb>=0.5.5
+rank-bm25>=0.2.2
+networkx>=3.2
+pyvis>=0.3.2
+groq>=0.9.0
+streamlit>=1.35
+plotly>=5.20
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+python-dotenv>=1.0
+pytest>=8.0
