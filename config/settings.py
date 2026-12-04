@@ -16,8 +16,20 @@ from dotenv import load_dotenv
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Load variables from GraphFuse/.env if the file exists (does nothing otherwise).
+# Load variables from GraphFuse/.env if the file exists (does nothing otherwise).
 load_dotenv(PROJECT_ROOT / ".env")
 
+
+def get_config_value(name: str, default: str = "") -> str:
+    value = os.getenv(name)
+    if value:
+        return value
+
+    try:
+        import streamlit as st
+        return str(st.secrets.get(name, default))
+    except Exception:
+        return default
 
 @dataclass(frozen=True)
 class Settings:
@@ -42,9 +54,10 @@ class Settings:
     )
 
     # ---- Groq (LLM) ----------------------------------------------------
-    groq_api_key: str = os.getenv("GROQ_API_KEY", "")
-    # Check https://console.groq.com/docs/models for currently available models.
-    groq_model: str = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    groq_api_key: str = get_config_value("GROQ_API_KEY")
+    groq_model: str = get_config_value(
+        "GROQ_MODEL", "llama-3.3-70b-versatile"
+    )
 
     # ---- Retrieval parameters (simple defaults, NOT tuned) ---------------
     candidate_k: int = 20        # candidates fetched from each retriever
